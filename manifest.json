@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Avalanche",
+  "name": "claudeai-avalanche",
   "version": "1.0.0",
   "description": "Endless snow on claude.ai: a speed button, snowballs with no maximum size, and drifts that fill the page.",
   "minimum_chrome_version": "111",

@@ -1,4 +1,4 @@
-# Avalanche
+# claudeai-avalanche
 
 A Chrome extension for the snow on claude.ai's new chat page.
 
@@ -28,7 +28,7 @@ The numbers at the top of `snow.js` set the speed, how quickly a resting ball gr
 
 ## When claude.ai changes
 
-The edits match claude.ai's current code, so an update there can break some of them. Any that no longer match are skipped and listed in the page console under `[Avalanche]`. To check them outside the browser, save claude.ai's snow modules in a folder and run `node test/patches.mjs <folder>`.
+The edits match claude.ai's current code, so an update there can break some of them. Any that no longer match are skipped and listed in the page console under `[claudeai-avalanche]`. To check them outside the browser, save claude.ai's snow modules in a folder and run `node test/patches.mjs <folder>`.
 
 ## Licence
 

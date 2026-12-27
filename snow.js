@@ -99,10 +99,10 @@
       next = next.replace(find, replace);
       (next === before ? state.missed : applied).push(name);
     }
-    if (state.missed.length) console.warn("[Avalanche] claude.ai changed; not applied:", state.missed.join(", "));
+    if (state.missed.length) console.warn("[claudeai-avalanche] claude.ai changed; not applied:", state.missed.join(", "));
     const made = compile(next);
     if (typeof made !== "function") {
-      console.warn("[Avalanche] The page refused the edited snow; the original is running.");
+      console.warn("[claudeai-avalanche] The page refused the edited snow; the original is running.");
       return run;
     }
     state.applied.push(...applied);
@@ -115,7 +115,7 @@
     try {
       args = args.map((a) => (typeof a === "function" ? patch(a) : a));
     } catch (error) {
-      console.warn("[Avalanche]", error);
+      console.warn("[claudeai-avalanche]", error);
     }
     return push.apply(this, args);
   };
